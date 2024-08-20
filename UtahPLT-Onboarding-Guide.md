@@ -9,7 +9,7 @@ We're thrilled to start working with you. Follow this onboarding guide to get se
 - [ ]  Send an email to one of the [administrative assistants](https://www.cs.utah.edu/category/people/staff/front-desk/) at the front desk to get your 2180 lab key set up
 - [ ]  Join the department-wide mailing lists
     - [Mailing Lists](http://mailman.cs.utah.edu/mailman/listinfo) has a list of  CS grad lists or CS lists
-    - Eric Eide’s group hosts a seminar every other semester and maintains a mailing list for that. I would recommend that.
+    - Eric Eide’s group hosts a seminar every other semester and maintains a mailing list for that. I would recommend that. [Sign up](http://mailman.cs.utah.edu/mailman/listinfo/csl-sem)
     - You could also consider subscribing to the [upenn types forum mailing list](https://lists.seas.upenn.edu/mailman/listinfo/types-list) for type theory discussions.
 - [ ]  [For PhDs] Get your work environment setup
     - Reach out to your Advisor with relevant purchasing links if you need any equipment. They will typically have a budget for this.
