@@ -12,5 +12,4 @@ We're thrilled to start working with you. Follow this onboarding guide to get se
     - Eric Eide’s group hosts a seminar every other semester and maintains a mailing list for that. I would recommend that.
     - You could also consider subscribing to the [upenn types forum mailing list](https://lists.seas.upenn.edu/mailman/listinfo/types-list) for type theory discussions.
 - [ ]  [For PhDs] Get your work environment setup
-    - See the (link to page explaining startup fund)
-    - After deciding what you need and send an email to the front office with links and CC Ben
+    - Reach out to your Advisor with relevant purchasing links if you need any equipment. They will typically have a budget for this.
